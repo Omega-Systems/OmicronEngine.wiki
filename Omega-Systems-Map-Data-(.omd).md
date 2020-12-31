@@ -19,10 +19,10 @@ The following section contains a list of all possible object types in a omd-File
 						in the same version as the file handler uses
 
 ## spawn
-`pos X Y Z`				This command sets the player spawn position
-`rot ANGLE`			This command sets the player spawn rotation
+`pos X Y Z`			This command sets the player spawn position  
+`rot ANGLE`			This command sets the player spawn rotation  
 
 ## sector
-`area X1 Y1 X2 Y2`		This command defines the area of the sector
-`wall X1 Y2 X2 Y2 COLOR`	This command adds a wall to the sector
-`queueu INDEX`			This command adds a reference to another visible wall
+`area X1 Y1 X2 Y2`		This command defines the area of the sector  
+`wall X1 Y2 X2 Y2 COLOR`	This command adds a wall to the sector  
+`queueu INDEX`			This command adds a reference to another visible wall  
