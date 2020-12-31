@@ -1,4 +1,4 @@
-The Omega Systems map data file format is designed to hold all the information about a map used by the Omicron Engine. It 
+The Omega Systems map data file format is designed to hold all the information about a map used by the Omicron Engine. It contains 
 
 # General Structure
 All information in a omd-File is part of an object. Every object belongs to an object type and has an optional index. An object is defined by using the following syntax:
@@ -8,7 +8,11 @@ def OBJECT_TYPE (INDEX)
 COMMAND ARG0 ARG1 …
 enddef
 ```
-Note that specifying the index is optional and if is not given it is assumed to be zero.
+Note that specifying the index is optional and if is not given it is assumed to be zero. Comments can be started with an double slash and a trailing space and end at the end of the line:
+
+```
+// COMMENT_TEXT
+```
 
 # Object Types
 
