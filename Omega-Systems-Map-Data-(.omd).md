@@ -19,20 +19,27 @@ Note that specifying the index is optional and if is not given it is assumed to 
 The following section contains a list of all possible object types in a omd-File.
 
 ## header
-`version VERSION`			This command checks if the file is written
-						in the same version as the file handler uses
+`version VERSION`			checks if the file is written in version the file handler is using
 
 ## spawn
-`pos X Y Z`			This command sets the player spawn position  
-`rot ANGLE`			This command sets the player spawn rotation  
+`pos X Y Z`			sets the player spawn position  
+`rot ANGLE`			sets the player spawn rotation  
 
 ## sector
-`area X1 Y1 X2 Y2`		This command defines the area of the sector  
-`wall X1 Y2 X2 Y2 COLOR`	This command adds a wall to the sector  
-`queue INDEX`			This command adds a reference to a visible sector
+`area X1 Y1 X2 Y2`		defines the area of the sector  
+`wall X1 Y2 X2 Y2 H1 H2 COLOR`	adds a wall to the sector  
+`queue INDEX`			adds a reference to a visible sector
 
 # Versions
 
 ## Version 1
 
-In version one there were no 
+Version 1 had no concept of objects. It only contains a version command and a list of walls.
+
+## Version 2
+
+Version 2 introduced objects and allowed the assigning of colors to walls.
+
+## Version 3
+
+Version 3 added the ability to define the height of both endpoints of the wall.
