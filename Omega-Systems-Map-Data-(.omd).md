@@ -29,4 +29,10 @@ The following section contains a list of all possible object types in a omd-File
 ## sector
 `area X1 Y1 X2 Y2`		This command defines the area of the sector  
 `wall X1 Y2 X2 Y2 COLOR`	This command adds a wall to the sector  
-`queueu INDEX`			This command adds a reference to another visible wall  
+`queue INDEX`			This command adds a reference to a visible sector
+
+# Versions
+
+## Version 1
+
+In version one there were no 
